@@ -1,0 +1,6 @@
+{
+  "name": "Portal Audit TI Inspektorat Jambi",
+  "description": "Sistem Informasi & Dashboard Interaktif Audit Teknologi Informasi dan SPBE Dinas PUPR Provinsi Jambi oleh Inspektorat Daerah",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
